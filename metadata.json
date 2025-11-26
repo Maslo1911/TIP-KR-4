@@ -1,0 +1,5 @@
+{
+  "name": "Smart Shopping List",
+  "description": "A modern, responsive shopping list application allowing users to track groceries, mark items as purchased, and manage their daily needs with local storage persistence.",
+  "requestFramePermissions": []
+}
